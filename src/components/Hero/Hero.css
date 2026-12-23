@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 500px;
+  margin: 0 auto;
+  padding: 40px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-family: Arial, sans-serif;
+}
+
+/* LEFT SIDE */
+
+.left {
+  width: 48%;
+}
+
+.left h1 {
+  color: #214f3e;
+  font-size: clamp(55px, 7vw, 76px);
+  font-weight: 400;
+  line-height: 0.92;
+  letter-spacing: -2px;
+  margin-bottom: 35px;
+}
+
+.left p {
+  max-width: 360px;
+  color: #455b52;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.left button {
+  background: #214f3e;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 13px 32px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.left button:hover {
+  background: #163a2d;
+  transform: translateY(-2px);
+}
+
+/* RIGHT SIDE */
+
+.right {
+  width: 48%;
+  height: 400px;
+  position: relative;
+}
+
+/* MAIN IMAGE */
+
+.main-img {
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  width: 78%;
+  height: 305px;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 12px;
+}
+
+/* SECONDARY IMAGE */
+
+.secondary-img {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+
+  width: 72%;
+  height: 145px;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 12px;
+  border: 4px solid white;
+  z-index: 2;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 45px;
+    padding: 40px 25px;
+  }
+
+  .left {
+    width: 100%;
+  }
+
+  .left h1 {
+    font-size: 60px;
+  }
+
+  .right {
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    margin: 0 auto;
+  }
+
+  .main-img {
+    width: 80%;
+    height: 270px;
+  }
+
+  .secondary-img {
+    width: 70%;
+    height: 130px;
+  }
+}
+
+@media (max-width: 480px) {
+  .left h1 {
+    font-size: 52px;
+  }
+
+  .right {
+    height: 300px;
+  }
+
+  .main-img {
+    height: 240px;
+  }
+
+  .secondary-img {
+    height: 115px;
+  }
+}
