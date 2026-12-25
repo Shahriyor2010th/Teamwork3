@@ -1,0 +1,133 @@
+.footer {
+  width: 100%;
+  background: #194d38;
+  padding: 0;
+  color: #d5e2d8;
+  box-sizing: border-box;
+}
+
+
+.footer-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #194d38;
+  padding: 80px 6% 20px;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.footer-heading {
+  font-size: clamp(28px, 3.2vw, 48px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+  margin: 0 0 30px;
+  color: #d5e2d8;
+}
+
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(213, 226, 216, 0.35);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: flex-end;
+  gap: 65px;
+  padding: 25px 0 65px;
+}
+
+.footer-content h4 {
+  font-size: 11px;
+  font-weight: 500;
+  margin: 0 0 8px;
+  color: #d5e2d8;
+}
+
+.footer-content a,
+.footer-content p {
+  display: block;
+  font-size: 10px;
+  line-height: 1.8;
+  color: rgba(213, 226, 216, 0.75);
+  text-decoration: none;
+  margin: 0;
+  transition: color 0.2s ease;
+}
+
+.footer-content a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(213, 226, 216, 0.35);
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.footer-bottom span,
+.footer-bottom a {
+  font-size: 9px;
+  color: rgba(213, 226, 216, 0.55);
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  color: white;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 0 3%;
+  }
+
+  .footer-container {
+    padding: 55px 25px 20px;
+  }
+
+  .footer-heading {
+    font-size: 30px;
+    letter-spacing: -1px;
+  }
+
+  .footer-content {
+    justify-content: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 45px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    padding: 45px 20px 20px;
+  }
+
+  .footer-heading {
+    font-size: 26px;
+  }
+
+  .footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 20px;
+  }
+
+  .footer-bottom {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .footer-bottom span {
+    width: 100%;
+  }
+}
